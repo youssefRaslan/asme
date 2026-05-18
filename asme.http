@@ -1,0 +1,6 @@
+@asme_HostAddress = http://localhost:5214
+
+GET {{asme_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
